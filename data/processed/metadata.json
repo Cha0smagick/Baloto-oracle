@@ -1,10 +1,10 @@
 {
-  "data_date": "2026-12-16",
-  "last_updated": "2026-12-17T12:03:12.419546+00:00",
-  "total_draws": 669,
+  "data_date": "2026-12-19",
+  "last_updated": "2026-12-20T11:22:17.814535+00:00",
+  "total_draws": 670,
   "date_range": {
     "start": "2021-05-01",
-    "end": "2026-12-16"
+    "end": "2026-12-19"
   },
   "games": [
     "Baloto",
@@ -18,12 +18,12 @@
   ],
   "draw_time": "23:00 COT",
   "source": "https://www.baloto.com/resultados (sitio oficial — scraping paginado hasta el fin del historial, sin datos sintéticos)",
-  "current_jackpot": 26000000000,
+  "current_jackpot": 26400000000,
   "draw_day_ranges": {
     "Saturday": {
       "start": "2021-05-01",
-      "end": "2026-12-12",
-      "count": 294
+      "end": "2026-12-19",
+      "count": 295
     },
     "Wednesday": {
       "start": "2021-05-05",
