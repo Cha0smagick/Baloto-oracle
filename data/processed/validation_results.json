@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-29T14:11:32.476663+00:00",
+  "generated_at": "2026-12-31T13:39:38.431320+00:00",
   "data": {
     "source": "https://www.baloto.com/resultados (sitio oficial, scraping paginado)",
-    "draws": 674,
-    "range": "2021-05-01 -> 2026-12-28"
+    "draws": 675,
+    "range": "2021-05-01 -> 2026-12-30"
   },
   "methodology": {
     "blind_test": "Walk-forward out-of-sample: entrenar solo con sorteos anteriores y comparar top-10/top-5 contra el resultado real; contraste con Monte Carlo y test binomial exacto.",
@@ -14,22 +14,22 @@
   "blind_test": {
     "bayesiano": {
       "test_draws": 150,
-      "mean_hits_top5": 0.5067,
-      "mean_hits_top10": 1.08,
+      "mean_hits_top5": 0.52,
+      "mean_hits_top10": 1.0933,
       "expected_hits_top5_random": 0.5814,
       "expected_hits_top10_random": 1.1628,
-      "binom_pvalue_top5": "0.9109",
-      "binom_pvalue_top10": "0.8684",
+      "binom_pvalue_top5": "0.8664",
+      "binom_pvalue_top10": "0.8271",
       "exceeds_chance_top10": false
     },
     "markov": {
       "test_draws": 150,
       "mean_hits_top5": 0.5733,
-      "mean_hits_top10": 1.1467,
+      "mean_hits_top10": 1.1533,
       "expected_hits_top5_random": 0.5814,
       "expected_hits_top10_random": 1.1628,
       "binom_pvalue_top5": "0.5717",
-      "binom_pvalue_top10": "0.5968",
+      "binom_pvalue_top10": "0.5629",
       "exceeds_chance_top10": false
     },
     "conclusion": "Los modelos NO superan significativamente el azar (p >= 0.05): no se detecta poder predictivo en los sorteos, consistente con eventos aleatorios independientes."
@@ -39,19 +39,19 @@
       "mean_auc": 0.5124,
       "auc_null_hypothesis": 0.5,
       "numbers_with_valid_auc": 43,
-      "mean_hits_top5": 0.5667,
-      "expected_hits_top5_random": 0.5814,
-      "lift_vs_random": 0.975
-    },
-    "logistic_regression": {
-      "mean_auc": 0.5238,
-      "auc_null_hypothesis": 0.5,
-      "numbers_with_valid_auc": 43,
       "mean_hits_top5": 0.6467,
       "expected_hits_top5_random": 0.5814,
       "lift_vs_random": 1.112
     },
-    "train_draws": 523,
+    "logistic_regression": {
+      "mean_auc": 0.5221,
+      "auc_null_hypothesis": 0.5,
+      "numbers_with_valid_auc": 43,
+      "mean_hits_top5": 0.62,
+      "expected_hits_top5_random": 0.5814,
+      "lift_vs_random": 1.066
+    },
+    "train_draws": 524,
     "test_draws": 150,
     "baseline_appearance_rate": 0.1163,
     "conclusion": "AUC medio ~0.5 y lift ~1.0: los clasificadores no encuentran patr\u00f3n aprovechable m\u00e1s all\u00e1 del azar."
@@ -59,33 +59,33 @@
   "unsupervised": {
     "pca": {
       "explained_variance_ratio": [
-        0.3075,
-        0.265,
-        0.1449,
-        0.1402
+        0.3072,
+        0.2651,
+        0.1448,
+        0.1403
       ],
       "cumulative_variance": [
-        0.3075,
-        0.5725,
-        0.7174,
-        0.8576
+        0.3072,
+        0.5723,
+        0.7171,
+        0.8573
       ],
       "interpretation": "Si la varianza est\u00e1 repartida en muchos componentes, no hay estructura latente dominante."
     },
     "kmeans": {
       "silhouette_by_k": {
-        "2": 0.2126,
-        "3": 0.2086,
-        "4": 0.171,
-        "5": 0.178,
-        "6": 0.1814
+        "2": 0.2124,
+        "3": 0.2095,
+        "4": 0.1713,
+        "5": 0.1742,
+        "6": 0.1779
       },
       "inertia_by_k": {
-        "2": 3756.93,
-        "3": 3100.29,
-        "4": 2797.61,
-        "5": 2573.63,
-        "6": 2375.94
+        "2": 3762.56,
+        "3": 3104.78,
+        "4": 2801.81,
+        "5": 2583.42,
+        "6": 2394.14
       },
       "interpretation": "Silhouette < 0.25 sin m\u00e1ximo claro indica clusters no separables (sorteos intercambiables)."
     },
@@ -96,40 +96,40 @@
           "pair": "3-16",
           "observed": 0.0,
           "expected": 0.0111,
-          "chi2": 9.336,
-          "pvalue": "0.0022",
+          "chi2": 9.317,
+          "pvalue": "0.0023",
           "fdr_significant": false
         },
         {
           "pair": "9-20",
-          "observed": 0.003,
+          "observed": 0.0044,
           "expected": 0.0111,
-          "chi2": 9.214,
-          "pvalue": "0.0024",
+          "chi2": 7.581,
+          "pvalue": "0.0059",
           "fdr_significant": false
         },
         {
           "pair": "21-31",
           "observed": 0.003,
           "expected": 0.0111,
-          "chi2": 6.859,
-          "pvalue": "0.0088",
+          "chi2": 6.839,
+          "pvalue": "0.0089",
           "fdr_significant": false
         },
         {
           "pair": "5-41",
-          "observed": 0.0045,
+          "observed": 0.0044,
           "expected": 0.0111,
-          "chi2": 6.515,
-          "pvalue": "0.0107",
+          "chi2": 6.494,
+          "pvalue": "0.0108",
           "fdr_significant": false
         },
         {
           "pair": "35-43",
-          "observed": 0.0045,
+          "observed": 0.0044,
           "expected": 0.0111,
-          "chi2": 5.896,
-          "pvalue": "0.0152",
+          "chi2": 5.876,
+          "pvalue": "0.0153",
           "fdr_significant": false
         }
       ],
@@ -139,66 +139,66 @@
   },
   "inferential_exact": {
     "kolmogorov_smirnov_uniformity": {
-      "statistic": 0.0181,
-      "pvalue": "0.9721",
+      "statistic": 0.0182,
+      "pvalue": "0.9661",
       "null_simulations": 500,
       "note": "p calibrado por Monte Carlo: la nula replica el muestreo 5-de-43 sin reemplazo."
     },
     "cramer_von_mises": {
-      "statistic": 0.1833,
-      "pvalue": "0.9561",
+      "statistic": 0.1853,
+      "pvalue": "0.9501",
       "null_simulations": 500
     },
     "runs_wald_wolfowitz": {
       "parity": {
-        "z": -0.372,
-        "pvalue": "0.7096"
+        "z": -0.338,
+        "pvalue": "0.7353"
       },
       "high_low": {
-        "z": -0.549,
-        "pvalue": "0.5832"
+        "z": -0.579,
+        "pvalue": "0.5629"
       },
       "note": "p >= 0.05 \u2192 secuencias compatibles con aleatoriedad."
     },
     "ljung_box_sum_series": {
       "lag1": {
-        "stat": 0.478,
-        "pvalue": "0.4893"
+        "stat": 0.471,
+        "pvalue": "0.4927"
       },
       "lag5": {
-        "stat": 3.063,
-        "pvalue": "0.6903"
+        "stat": 3.075,
+        "pvalue": "0.6884"
       },
       "lag10": {
-        "stat": 4.522,
-        "pvalue": "0.9208"
+        "stat": 4.589,
+        "pvalue": "0.9169"
       },
       "lag20": {
-        "stat": 13.578,
-        "pvalue": "0.8512"
+        "stat": 13.768,
+        "pvalue": "0.8421"
       }
     },
     "fisher_exact_top_pair": {
       "pair": "9-20",
-      "cooccurrences": 2,
-      "odds_ratio": 0.136,
-      "pvalue": "4.94e-04",
+      "cooccurrences": 3,
+      "odds_ratio": 0.204,
+      "pvalue": "0.0020",
       "fdr_significant": false,
       "tested_pairs": 902,
       "note": "Par m\u00e1s fuerte de 903, con p bruto y supervivencia a BH sobre 903."
     },
     "poisson_gaps": {
       "mean_gap_mean": 8.55,
-      "mean_gap_variance": 63.92,
+      "mean_gap_variance": 63.96,
       "theoretical_geometric_variance": 65.36,
-      "geometric_gof_chi2": 5.605,
-      "geometric_gof_pvalue": "0.5865",
+      "geometric_gof_chi2": 5.56,
+      "geometric_gof_pvalue": "0.5919",
       "note": "GOF chi-cuadrado de los gaps agrupados contra la geom\u00e9trica con p=5/43 (apariciones independientes por sorteo)."
     },
     "shannon_entropy": {
-      "entropy_bits": 5.4212,
+      "entropy_bits": 5.421,
       "max_entropy_bits": 5.4263,
-      "ratio": 0.9991,
+      "ratio": 0.999,
       "note": "Ratio \u2248 1 \u2192 frecuencias casi uniformes (m\u00e1xima incertidumbre, sin favoritos)."
     },
     "conclusion": "Ning\u00fan test de aleatoriedad/uniformidad/independencia rechaza al 5%: los sorteos son compatibles con uniformes e independientes."
